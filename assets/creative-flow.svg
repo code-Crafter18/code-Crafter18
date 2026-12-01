@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title desc">
+  <title id="title">Imagine. Create. Evolve.</title>
+  <desc id="desc">Three floating cards connected by flowing light: turn curiosity into ideas, build thoughtful experiences, and keep learning. Cyan, violet, and mint accents glow against a midnight background.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#080F20"/><stop offset="1" stop-color="#17122D"/>
+    </linearGradient>
+    <linearGradient id="card" x2="1" y2="1">
+      <stop stop-color="#1A2540" stop-opacity=".95"/><stop offset="1" stop-color="#10182D" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="flow">
+      <stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#818CF8" stop-opacity=".18"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="308" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="310" fill="url(#background)"/>
+    <ellipse cx="480" cy="200" rx="420" ry="200" fill="url(#aura)">
+      <animate attributeName="opacity" values=".6;1;.6" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+    <g fill="#A5B4FC">
+      <circle cx="44" cy="100" r="2" opacity=".5"/>
+      <circle cx="316" cy="55" r="2" opacity=".5"><animate attributeName="opacity" values=".2;.8;.2" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="650" cy="43" r="1.5" opacity=".6"/>
+      <circle cx="914" cy="104" r="2" opacity=".5"><animate attributeName="opacity" values=".7;.2;.7" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="359" cy="276" r="1.5" opacity=".5"/>
+      <circle cx="889" cy="271" r="1.5" opacity=".4"/>
+    </g>
+    <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
+      <text x="480" y="38" fill="#A5B4FC" font-size="10" letter-spacing="3.5">FROM A SPARK TO SOMETHING REAL</text>
+      <text x="480" y="72" fill="#F1F5F9" font-size="25" font-weight="650" letter-spacing="-.5">Small ideas. Real possibilities.</text>
+    </g>
+    <path d="M210 184 C310 113 380 255 480 184 S650 113 750 184" fill="none" stroke="url(#flow)" stroke-opacity=".16" stroke-width="20"/>
+    <path d="M210 184 C310 113 380 255 480 184 S650 113 750 184" fill="none" stroke="url(#flow)" stroke-opacity=".7" stroke-width="1.5"/>
+    <g fill="#C4B5FD">
+      <circle r="4">
+        <animateMotion path="M210 184 C310 113 380 255 480 184 S650 113 750 184" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3">
+        <animateMotion path="M210 184 C310 113 380 255 480 184 S650 113 750 184" dur="6s" begin="-3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="6s" begin="-3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g transform="translate(92 110)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" repeatCount="indefinite"/>
+        <rect y="6" width="236" height="146" rx="20" fill="#030712" opacity=".4"/>
+        <rect width="236" height="146" rx="20" fill="url(#card)" stroke="#22D3EE" stroke-opacity=".35"/>
+        <rect x="94" y="19" width="48" height="48" rx="15" fill="#22D3EE" fill-opacity=".09"/>
+        <g transform="translate(118 43)" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-6 4 C-16 -6 -8 -15 0 -15 C8 -15 16 -6 6 4 L5 10 H-5 Z M-4 14 H4 M-2 17 H2"/>
+          <path d="M0 -22 V-25 M-17 -15 L-20 -18 M17 -15 L20 -18" opacity=".7">
+            <animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <g text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif">
+          <text x="118" y="96" fill="#ECFEFF" font-size="21" font-weight="600">Imagine</text>
+          <text x="118" y="121" fill="#9AAAC4" font-size="12">Curiosity becomes an idea.</text>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(362 110)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -5;0 2;0 -5" dur="7s" repeatCount="indefinite"/>
+        <rect y="6" width="236" height="146" rx="20" fill="#030712" opacity=".4"/>
+        <rect width="236" height="146" rx="20" fill="url(#card)" stroke="#A78BFA" stroke-opacity=".4"/>
+        <rect x="94" y="19" width="48" height="48" rx="15" fill="#A78BFA" fill-opacity=".1"/>
+        <g transform="translate(118 43)" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M0 -15 L19 -5 L0 5 L-19 -5 Z"/>
+          <path d="M-19 3 L0 13 L19 3 M-19 11 L0 21 L19 11">
+            <animate attributeName="opacity" values=".4;1;.4" dur="4s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <g text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif">
+          <text x="118" y="96" fill="#F5F3FF" font-size="21" font-weight="600">Create</text>
+          <text x="118" y="121" fill="#9AAAC4" font-size="12">Build with care and purpose.</text>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(632 110)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 1;0 -5;0 1" dur="8s" repeatCount="indefinite"/>
+        <rect y="6" width="236" height="146" rx="20" fill="#030712" opacity=".4"/>
+        <rect width="236" height="146" rx="20" fill="url(#card)" stroke="#6EE7B7" stroke-opacity=".35"/>
+        <rect x="94" y="19" width="48" height="48" rx="15" fill="#6EE7B7" fill-opacity=".08"/>
+        <g transform="translate(118 43)" fill="none" stroke="#6EE7B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M0 -17 L4 -4 L17 0 L4 4 L0 17 L-4 4 L-17 0 L-4 -4 Z"/>
+          <path d="M17 -17 V-9 M13 -13 H21">
+            <animate attributeName="opacity" values=".25;1;.25" dur="3.5s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <g text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif">
+          <text x="118" y="96" fill="#ECFDF5" font-size="21" font-weight="600">Evolve</text>
+          <text x="118" y="121" fill="#9AAAC4" font-size="12">Learn. Refine. Go further.</text>
+        </g>
+      </g>
+    </g>
+    <path d="M372 285 H588" stroke="url(#flow)" stroke-opacity=".4" stroke-linecap="round"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="309" rx="24" fill="none" stroke="#818CF8" stroke-opacity=".22"/>
+</svg>

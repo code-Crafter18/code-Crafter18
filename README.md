@@ -21,7 +21,7 @@ I'm **Likhith Varma**, a developer who enjoys turning practical problems into us
 
 <div align="center">
 
-![Animated developer terminal: build useful things, solve the next problem, keep improving](./assets/terminal.svg)
+![Imagine, Create, Evolve — floating cards connected by flowing light](./assets/creative-flow.svg)
 
 </div>
 
